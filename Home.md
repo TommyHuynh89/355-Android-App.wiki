@@ -4,6 +4,7 @@ Members: Tommy Huynh
          Quan Ma
          Jose Ramirez
          Brad Clifford
+         Artis
 
 Android App Ideas:
 
